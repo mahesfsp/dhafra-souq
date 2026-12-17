@@ -40,6 +40,12 @@ Small family businesses and farms in Liwa, Mezaira'a, Madinat Zayed, Ghayathi, R
 - "My shops" list saved on the visitor's phone
 - Share shop button
 - A demo shop (Umm Saeed Dates & Honey). This one is fictional, so it only shows a preview of the message instead of sending it.
+- Arabic and English. One tap switches the whole app, and the order message is sent in the language the customer is using. The QR poster is printed in both languages.
+- Edit my shop. The seller can change products, prices or delivery details later and get a new link and QR.
+- Discover Al Dhafra shops. A map and list of family businesses across the region (Liwa, Mezaira'a, Madinat Zayed, Ghayathi, Ruwais, Mirfa, Sila, Delma), with search and filters by area and type. Visitors can open a shop or get directions to visit outside the festival season.
+- Seller tools. Sellers can add opening hours, a pickup or farm location (paste a Google Maps link or tap "Use my current location") and their Instagram. They can also send a "We're back" message to past customers on WhatsApp and ask to be listed in Discover.
+
+**Simulation note:** the 8 shops on the Discover page are fictional sample shops, placed at real Al Dhafra town locations. Their order buttons only show a preview. Real sellers are added to `shops.json` when they ask to be listed.
 
 ## Technical notes
 
@@ -48,6 +54,7 @@ I kept it as simple as possible so it can run for free:
 - Plain HTML, CSS and JavaScript. No backend and no database.
 - The shop details are compressed and stored inside the link itself (after `#shop/`), so creating a shop doesn't need a server.
 - Saved shops are kept in the visitor's browser (localStorage).
+- The Discover directory is a simple `shops.json` file in this repo. The map uses Leaflet with OpenStreetMap.
 - QR codes use the qrcodejs library.
 - Hosted on GitHub Pages.
 
@@ -55,6 +62,7 @@ Files:
 - `index.html` – main page
 - `styles.css` – design and the print layout for the QR poster
 - `app.js` – all the app logic
+- `shops.json` – the shops listed on the Discover page
 
 To run it on your computer, open this folder in a terminal and run `python -m http.server 8000`, then go to http://localhost:8000
 
@@ -62,11 +70,19 @@ To run it on your computer, open this folder in a terminal and run `python -m ht
 
 I tested the app with real people. Details are in [TESTING.md](TESTING.md).
 
+## What I changed after testing
+
+| Feedback | What I did |
+|---|---|
+| Many Al Dhafra sellers prefer Arabic | Added an Arabic/English switch for the whole app, Arabic order messages and a bilingual QR poster |
+| Sellers need to change prices or products later | Added "Edit my shop" (only shown on the phone that created the shop) and a "Shops I created" list |
+| The delivery field was not clear | Changed it to "How do customers get their order?" with a short hint, and the customer field to "Deliver to (emirate)" |
+
+Old shop links from the first version still work.
+
 ## What I plan to add next
 
-- Arabic and English
-- Product photos
-- Option to edit a shop after creating it
+- Product photos (needs a small image service, because photos are too big to fit inside the shop link)
 - A "We're back at Liwa Festival" message that sellers can send to their old customers
 
 ## License

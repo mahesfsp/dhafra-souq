@@ -1,0 +1,77 @@
+{
+ "updated": "2026-12-16",
+ "shops": [
+  {
+   "code": "zfZAxTsNAFESvMpoCmpVlJ7ESuUOECAmoAqKIKH7IT7xge6NdkxAQEgeAigNwBBokeo7CCTgCOERINLTzn-bPzC0rZjwpSwxFdYK-1BqwhX1X6YqG7s91KqUtGlmY8UhvxHrZFhoGZjzOvSpmWqmX2roqwE0xkVox826pPsBWqHPFoV0KnAQbIpwqghYFpP6RBxpqu5ACulC_Ql_PtRyrj2g4YcZdd-WtetQOUhTQ0vomsEErxc5eP8KgySBjt1C04rjRaJgzY19ssULn4_4piTEv8f7270MazpmNRjzIpZCw7hFo2I1pmOByhrG7_oY-nx9eeWZGHNqJR75ZLek1WBrHmOFC_Jp7fFlzzcCYS6iVhu104_brdGZYMmOrHSWdlknbUbfXa7pr6Zgld18",
+   "n": "Umm Saeed Dates & Honey",
+   "ar": "تمور وعسل أم سعيد",
+   "a": "Mezaira'a",
+   "cat": "dates",
+   "sample": true,
+   "tags": "Khalas dates, Sidr honey, Date paste"
+  },
+  {
+   "code": "zbZBBSgNBEEWvUvx1EZyJEendYMxGJYLgJmRRM9PJNJnuHrp7EBEhB3CXA3gJ994lJ_AIOqNk5bZ4_1X9eoGDwq15ElpKNJEWEiwtgo4NGB4KRUt34qLvg6GNWNM-00aCBUP-kmBEKDzqrU5StjqSuJpqSTrSJnhLvg9jhpyWQKnRNC6se6cjU2eqna7HcRSryfrgjNtOwKihcG-qXd-RpJEYNEw-UDUcpAMlT0XZ07yR0tD0jIrrORgNFBbBHPeHB0l0SWKP-0NGnWVaVum4PxRdAKODWq0wVk7eSvI6gpHNwMhpt_0hvt7fPrHmFa76qrelDiOQ_wOMP6ObRlqJv-XBOB9U2Yn8wHrNsFDIp5Ms59l0cjG4am09VPb6DQ",
+   "n": "Liwa Oasis Farm Fresh",
+   "ar": "خيرات مزرعة واحة ليوا",
+   "a": "Liwa",
+   "cat": "farm",
+   "sample": true,
+   "tags": "Farm tomatoes, Cucumbers, Fresh Khalas dates"
+  },
+  {
+   "code": "zfZBBTsMwEEWvMvprE7UpQcG70gpYso-ymCRubdWOKycRRAipd-iSBSvEvXoCjgAxQgIhsZz578_Mn0e0kLjRPHKvDa3YKUtrNmGEgIfElWnplh03tGFn7NTmHw4IdJC4DqrTVEe3M3ZH3DZkueKWNsE78kMgf9-SVqEh09K3PYFAA4k7U--G_S-FVt7bs8o_UO2HYFSg3tOyGmituTJxwdJOxSYwBDQk1mzsSBenw_GS2EUkOx2OOe0dBPaQRfHnUgikGQTmZE0f1Cf3_vL6jFIU-HpGTDEB-X9UDF1rpbpJPJ_FsTPaRvLtgLIUcJBIF0m-yESWJvl8yq6ch5w_fQA",
+   "n": "Ghayathi Camel Dairy",
+   "ar": "ألبان الإبل – غياثي",
+   "a": "Ghayathi",
+   "cat": "dairy",
+   "sample": true,
+   "tags": "Fresh camel milk, Camel laban, Camel milk cheese"
+  },
+  {
+   "code": "zTc9NTgJBEAXgq1TeuiH8CMTeGdSYoHFBXBEWhV3DdOieJt09Q4jxLC49golLT-QRdBgWbCtf6r33hgoaS-uYFmUIieaRi5ygEKDx4j0tSna2YCjwWUIhQeOBK9M7hEYq2rPzvSKGytCG005yUuQ5J-LKUBGCodfQSDxdjVAuhXJkY7MNFTs68LEPBQONeaijlUg5EDtH4m3kLEnRaEA3d7dQKKHxHI3E9vuRsvVCP1_0aA9M95KybdhRKdFm3go11jneChT20KsVupFdSShMB1DwYmzt_8nvx-c31mqFZV1E7op7bt1162KoK3PJnmTHmw1fLITCbAIFx_EU2tG1gofG6Ko_GI_VZNifTdu54gP08P0P",
+   "n": "Sila Khoos Crafts",
+   "ar": "حِرف الخوص – السلع",
+   "a": "Sila",
+   "cat": "crafts",
+   "sample": true,
+   "tags": "Khoos basket, Sufra food mat, Mekabba food cover"
+  },
+  {
+   "code": "zXY47TgMxFEW38nRrE00-A8hdBJHSRCmgIkrxgh3Gij-RPRZECCl7CD0lEjUrygpYAnj4FDSvuecdnUd4SMxYGc8t3fBOK5pnRdOQk4ZAgMTY0pSdtobW7IzdQYD_P0EgQWIanD5ZWe2VVrTKmyaESOwVhawoGJsEOfNQth2FHH-EtA6R7rVSxt-lDp8Y1YOAgsRFyNHoSG0gtpa0M5FbnQQNahpPLiHQQOKK2-P-cN1kqo_7Q7-irYPAFnKx6KJ-YyBQ1xDoVxXdfREfL2_PWIoF5t-BZaqrcgfkbAe8vnfAjFebhiOT8bfap2KMXhfhqAiTY2v_hEsBB4nBsHd6PhL1sHdWFUhpFyD7T58",
+   "n": "Madinat Zayed Oud House",
+   "ar": "دار العود – مدينة زايد",
+   "a": "Madinat Zayed",
+   "cat": "oud",
+   "sample": true,
+   "tags": "Home bukhoor, Oud oil, Mabkhara incense burner"
+  },
+  {
+   "code": "zVc9BSgNBEAXQqxR_3QQncRR6F0hAiKAEXIUsKulKpsn09NjdYxxE8AKuPIB7L-Deo3gCj6CThKjrevX5_wEVNKbNlm2kC--EJjYtC6mg4KFx4xxNORbWQIGPFAoRGmNnAydLcSuSInFlaBGETSTHRogTFV3k59MLlc0tW8dJUZA1r3d2U7ATCT0oGGhc2-WmqclWdOjjAxkp7Z2ElmwVrREaljQqeBVYUZbTcDyCQgGNq2AkkK-EDLe0kJUPQh_vNGJbtlCooWczXB5K0NamggwnodiGpobCIIfCwt-TX9Hg5Ofj6_X5DXM1w3TXd7cLCv3uVvNy08HsH5zs5_zS_A89O8q5goNG_7SXZSrv984H3X5xHjp7_AY",
+   "n": "Ruwais Home Kitchen",
+   "ar": "مطبخ بيتي – الرويس",
+   "a": "Ruwais",
+   "cat": "food",
+   "sample": true,
+   "tags": "Luqaimat with date syrup, Regag bread, Khameer bread"
+  },
+  {
+   "code": "zTc49TsNAEMXxq4xeBdIQOYndbBclpKNAKaMUQ7yOR9q1rV0bESFugAQ3yC2AmgvBESDOBzSv-umv94gKBjcaCqGFFZpKuy7BqGEwcXTb3YlGpUK8ui0YctJgRBgsuuoqD2pzKjSWJFVOsdG1Ja8PNlIRak9Ch_5eaLU5xgZg5DCY1l1QG6itSZwj6zVIayPTKKPJ9QyMEgYzUbclKVobKKXG0-f7sTq3sdV7caQVxc57G8BoYJZLzP6OXXhxtrwEI0v6SWjz6753rzuseIn5Hp2fgzFK-jmx57evj5deHqKxDOobMNJs77L_uRXDw2CUDobJmLPxIO1Rbn0NM3z6AQ",
+   "n": "Mirfa Sea Catch",
+   "ar": "صيد المرفأ",
+   "a": "Mirfa",
+   "cat": "sea",
+   "sample": true,
+   "tags": "Dried fish (maleh), Fish spice mix, Dried shrimp"
+  },
+  {
+   "code": "zTY8xTsNAFESv8jUNzceKnRjQdlFCQUWklFaKxf6OV9m1rd0FyUJcgSvQcjyOgLyRrNTz5mnmEz0U9mKdpoNob2nndRsDGMMSmGB131CrnbETGHpJXlICRoDC0WlraUyWmQ-dWEt18pHpw2i8NPQ2UerehSt635gP05-pMyEOfsrAaKCwG969EU9xoNkqzngdJTAVJW2f92B0UHj1jfhAup8oGidgjFBVheuVi0zkTX8GY7OaMyP1zPz9fP_ixBWOaWHrdao-lWBsy1vgcLsw7aNa-4aCRDDWszRIpKGlh6V2YjgoFJusXD1yWWTrPJ9PiRug8q9_",
+   "n": "Delma Pearl Crafts",
+   "ar": "حِرف اللؤلؤ – دلما",
+   "a": "Delma Island",
+   "cat": "crafts",
+   "sample": true,
+   "tags": "Pearl key ring, Shell frame, Pearl-diving story card set"
+  }
+ ]
+}
