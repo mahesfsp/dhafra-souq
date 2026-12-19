@@ -5,7 +5,7 @@ A simple way for Al Dhafra family businesses to keep selling to visitors after L
 Tatweer Hackathon Edition 2 – Community track (From visitors to opportunity)
 
 **Try it:** https://mahesfsp.github.io/dhafra-souq/ (works on any phone browser, no install, no account)
-**Demo video:** (add link)
+**Demo video:** https://youtu.be/pWxb8uS9-6c
 
 ## Why I built this
 

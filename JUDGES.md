@@ -5,7 +5,7 @@ Tatweer Hackathon Edition 2 · Track 2: Community · solo entry (Maheswari Marim
 | | |
 |---|---|
 | **Live app** | https://mahesfsp.github.io/dhafra-souq/ (open on a phone, no install, no account) |
-| **Demo video** | (add link) |
+| **Demo video** | https://youtu.be/pWxb8uS9-6c |
 | **Repository** | https://github.com/mahesfsp/dhafra-souq |
 | **Testing evidence** | [TESTING.md](TESTING.md) |
 
