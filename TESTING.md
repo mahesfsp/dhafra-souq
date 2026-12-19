@@ -18,22 +18,6 @@ Everyone below is a real person from outside my team (I take part solo). I descr
 - **What he asked for:** clearer wording for the delivery field, and a way to edit a shop after creating it
 - **What I changed:** reworded the delivery fields and added "Edit my shop"
 
-## Round 2 – Final version (Dec 2026)
-
-### Tester 3 – (role)
-- **How tested:** · **Date:**
-- **What they did:**
-- **What worked:**
-- **What they said / asked for:**
-- **What I changed or will change:**
-
-### Tester 4 – (role)
-- **How tested:** · **Date:**
-- **What they did:**
-- **What worked:**
-- **What they said / asked for:**
-- **What I changed or will change:**
-
 ## Key learnings
 
 1. Ordering through WhatsApp felt natural, because sellers and customers already use it every day.
